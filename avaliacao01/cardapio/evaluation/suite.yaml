@@ -1,0 +1,4 @@
+- tab: "Saída esperada"
+  testcases:
+    - stdout: |
+      Total: R$47.00

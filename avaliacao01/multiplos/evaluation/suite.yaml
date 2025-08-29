@@ -1,0 +1,7 @@
+- tab: "Saída esperada"
+  testcases:
+    - stdout: |
+      3 6 9 12
+      Quantidade: 4
+      Soma: 30
+      Produção: BAIXA
